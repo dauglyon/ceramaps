@@ -1,0 +1,6 @@
+dep_id,site_name,dev_stat,fips_code,huc_code,quad_code,url,code_list,lat,lon,source_layer,ceramic_relevant
+10256314,O&#39;Brien Shale Quarry,Producer,f06045,h18010108,q40124SWD3,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10256314,STN_C,39.12677,-123.5289,ms:mrds-high,True
+10236881,Whipple Prospect,Unknown,f06045,h18010108,q40124SWE4,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10236881,CU,39.07347,-123.4214,ms:mrds-high,True
+10031361,Whipple,Occurrence,f06045,h18010108,q40124SWE4,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10031361,CU,39.07737,-123.43582,ms:mrds-high,True
+10040628,Anderson Valley Placer,Occurrence,f06045,h18010108,q40124SWE4,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10040628,HG AU PGE_PT PGE_IR ZR,39.07459,-123.46277,ms:mrds-high,True
+10261903,Anderson Valley,Unknown,f06045,h18010108,q40124SWE4,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10261903,HG AU PGE_IR PGE_PT ZR,39.06597,-123.4403,ms:mrds-high,True

@@ -1,0 +1,13 @@
+{
+  "fetched_at": "2026-04-28T03:35:33.253982+00:00",
+  "endpoint": "https://ngmdb.usgs.gov/connect/apiv1/mv/",
+  "bbox": [
+    -123.85,
+    39.0,
+    -123.2,
+    39.5
+  ],
+  "n_products": 45,
+  "n_fine_scale_le_100k": 15,
+  "n_medium_scale_le_250k": 12
+}

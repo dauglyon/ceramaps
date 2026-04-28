@@ -1,0 +1,7 @@
+{
+  "fetched_at": "2026-04-28T03:49:20.172322+00:00",
+  "endpoint": "https://mrdata.usgs.gov/services/wfs/nuresed",
+  "n_extended": 0,
+  "n_wider_capped": 0,
+  "verdict": "no NURE coverage of the Mendocino coast \u2014 drop geochem signal in scoring"
+}

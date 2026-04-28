@@ -1,0 +1,23 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Source data (large, reproducible from scripts; see per-project READMEs).
+# We commit derived artifacts but keep raw downloads out of git.
+*/data/raw/
+data/raw/
+
+# Temporary
+/tmp/
+*.log
