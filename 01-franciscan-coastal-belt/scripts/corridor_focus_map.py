@@ -37,6 +37,7 @@ def main():
     bbox = gpd.GeoSeries([box(*CORRIDOR_WGS84)], crs="EPSG:4326")
     gdf["geometry"] = gdf.geometry.intersection(bbox.union_all())
     gdf = gdf[~gdf.geometry.is_empty].copy()
+    water = gdf[gdf["PTYPE"] == "water"].to_crs(crs)
     gdf = gdf[gdf["PTYPE"] != "water"].to_crs(crs)
     fr = gdf[gdf["PTYPE"].isin(["KJf", "KJfs", "KJfm"])]
     um = gdf[gdf["PTYPE"] == "um"]
@@ -49,12 +50,16 @@ def main():
     ).to_crs(crs)
 
     fig, ax = plt.subplots(figsize=(11, 12))
-    im = ax.imshow(arr, extent=extent, origin="upper", cmap="RdBu_r", vmin=-30, vmax=30)
+    if not water.empty:
+        water.plot(ax=ax, color="#cce4f3", edgecolor="none", zorder=0)
+    im = ax.imshow(arr, extent=extent, origin="upper", cmap="RdBu_r", vmin=-30, vmax=30, zorder=1)
     plt.colorbar(im, ax=ax, label="residual anomaly (nT)", shrink=0.7)
+    if not water.empty:
+        water.boundary.plot(ax=ax, color="#1f4f70", lw=1, zorder=2)
 
-    faults.plot(ax=ax, color="black", lw=0.6, alpha=0.7, label="contacts/faults")
-    fr.boundary.plot(ax=ax, color="lime", lw=2, label="Franciscan KJf/KJfs/KJfm")
-    um.boundary.plot(ax=ax, color="purple", lw=2, label="Ultramafic (serpentinite)")
+    faults.plot(ax=ax, color="black", lw=0.6, alpha=0.7, label="contacts/faults", zorder=3)
+    fr.boundary.plot(ax=ax, color="lime", lw=2, label="Franciscan KJf/KJfs/KJfm", zorder=4)
+    um.boundary.plot(ax=ax, color="purple", lw=2, label="Ultramafic (serpentinite)", zorder=5)
 
     for (name, _, _), pt in zip(towns_wgs, town_pts):
         ax.plot(pt.x, pt.y, "ko", ms=5)

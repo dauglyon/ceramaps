@@ -36,6 +36,7 @@ def main():
     bbox = gpd.GeoSeries([box(*CORRIDOR_WGS84)], crs="EPSG:4326")
     gdf["geometry"] = gdf.geometry.intersection(bbox.union_all())
     gdf = gdf[~gdf.geometry.is_empty].copy()
+    water = gdf[gdf["PTYPE"] == "water"].to_crs(crs)
     gdf = gdf[gdf["PTYPE"] != "water"].to_crs(crs)
     fr = gdf[gdf["PTYPE"].isin(["KJf", "KJfs", "KJfm"])]
     um = gdf[gdf["PTYPE"] == "um"]
@@ -57,10 +58,14 @@ def main():
     ).to_crs(crs)
 
     fig, ax = plt.subplots(figsize=(11, 12))
-    ax.imshow(arr, extent=extent, origin="upper", cmap="RdBu_r", vmin=-30, vmax=30, alpha=0.6)
-    fault_lines.plot(ax=ax, color="black", lw=0.7, alpha=0.7, label="faults")
-    fr.boundary.plot(ax=ax, color="lime", lw=2, label="Franciscan")
-    um.boundary.plot(ax=ax, color="purple", lw=2.5, label="ultramafic")
+    if not water.empty:
+        water.plot(ax=ax, color="#cce4f3", edgecolor="none", zorder=0)
+    ax.imshow(arr, extent=extent, origin="upper", cmap="RdBu_r", vmin=-30, vmax=30, alpha=0.6, zorder=1)
+    if not water.empty:
+        water.boundary.plot(ax=ax, color="#1f4f70", lw=1, zorder=2)
+    fault_lines.plot(ax=ax, color="black", lw=0.7, alpha=0.7, label="faults", zorder=3)
+    fr.boundary.plot(ax=ax, color="lime", lw=2, label="Franciscan", zorder=4)
+    um.boundary.plot(ax=ax, color="purple", lw=2.5, label="ultramafic", zorder=5)
 
     # All distinct (de-duped) peaks, small dots colored by score
     sc = ax.scatter(
