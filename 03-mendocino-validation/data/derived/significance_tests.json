@@ -1,0 +1,172 @@
+[
+  {
+    "label": "02_talc_primary",
+    "score_source": "score_talc_primary.tif",
+    "centroid": [
+      -123.7238,
+      39.1663
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.6402553915977478,
+    "observed_mean_percentile_in_scope": 0.930005669593811,
+    "random_patch_mean": 0.44158325902372597,
+    "fraction_random_geq": 0.005,
+    "p_value": 0.005
+  },
+  {
+    "label": "03_talc_primary_new",
+    "score_source": "score03_talc_primary.tif",
+    "centroid": [
+      -123.7438,
+      39.2037
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.8101511597633362,
+    "observed_mean_percentile_in_scope": 0.9418975710868835,
+    "random_patch_mean": 0.5577572443634271,
+    "fraction_random_geq": 0.002,
+    "p_value": 0.002
+  },
+  {
+    "label": "02_east_edge_Mn_chert",
+    "score_source": "score_Mn_chert_primary.tif",
+    "centroid": [
+      -123.6263,
+      39.1963
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.5711613297462463,
+    "observed_mean_percentile_in_scope": 0.9605451822280884,
+    "random_patch_mean": 0.32863149112462997,
+    "fraction_random_geq": 0.003,
+    "p_value": 0.003
+  },
+  {
+    "label": "03_east_edge_Mn_chert",
+    "score_source": "score03_Mn_chert_primary.tif",
+    "centroid": [
+      -123.6263,
+      39.1963
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.5632573366165161,
+    "observed_mean_percentile_in_scope": 0.9814646244049072,
+    "random_patch_mean": 0.3426640836894512,
+    "fraction_random_geq": 0.011,
+    "p_value": 0.011
+  },
+  {
+    "label": "02_blueschist_primary",
+    "score_source": "score_blueschist_primary.tif",
+    "centroid": [
+      -123.6213,
+      39.3088
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.5955691933631897,
+    "observed_mean_percentile_in_scope": 0.9976872205734253,
+    "random_patch_mean": 0.3349174473276362,
+    "fraction_random_geq": 0.0,
+    "p_value": 0.0
+  },
+  {
+    "label": "03_blueschist_primary",
+    "score_source": "score03_blueschist_primary.tif",
+    "centroid": [
+      -123.6213,
+      39.3062
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.6750324368476868,
+    "observed_mean_percentile_in_scope": 0.9910662174224854,
+    "random_patch_mean": 0.3933604446398094,
+    "fraction_random_geq": 0.003,
+    "p_value": 0.003
+  },
+  {
+    "label": "02_bell_valley_talc_ext",
+    "score_source": "score_talc_extended.tif",
+    "centroid": [
+      -123.354,
+      39.006
+    ],
+    "patch_shape_rc": [
+      7,
+      9
+    ],
+    "observed_mean": 0.8203067183494568,
+    "observed_mean_percentile_in_scope": 0.9645568132400513,
+    "random_patch_mean": 0.5164050138406455,
+    "fraction_random_geq": 0.0,
+    "p_value": 0.0
+  },
+  {
+    "label": "03_bell_valley_talc_ext",
+    "score_source": "score03_talc_extended.tif",
+    "centroid": [
+      -123.354,
+      39.006
+    ],
+    "patch_shape_rc": [
+      7,
+      9
+    ],
+    "observed_mean": 0.3973225951194763,
+    "observed_mean_percentile_in_scope": 0.4050927460193634,
+    "random_patch_mean": 0.5208403195030987,
+    "fraction_random_geq": 0.809,
+    "p_value": 0.809
+  },
+  {
+    "label": "02_Mn_district",
+    "score_source": "score_Mn_chert_extended.tif",
+    "centroid": [
+      -123.3863,
+      39.4438
+    ],
+    "patch_shape_rc": [
+      9,
+      9
+    ],
+    "observed_mean": 0.8292017579078674,
+    "observed_mean_percentile_in_scope": 0.9901168346405029,
+    "random_patch_mean": 0.4260404420644045,
+    "fraction_random_geq": 0.0,
+    "p_value": 0.0
+  },
+  {
+    "label": "03_Mn_district_extension",
+    "score_source": "score03_Mn_chert_extended.tif",
+    "centroid": [
+      -123.3863,
+      39.4913
+    ],
+    "patch_shape_rc": [
+      8,
+      9
+    ],
+    "observed_mean": 0.8517471551895142,
+    "observed_mean_percentile_in_scope": 0.9946038722991943,
+    "random_patch_mean": 0.41142842585779726,
+    "fraction_random_geq": 0.004,
+    "p_value": 0.004
+  }
+]

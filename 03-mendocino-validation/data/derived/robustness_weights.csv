@@ -1,0 +1,9 @@
+target,scope,stable_top1_fraction,mean_top5_jaccard
+talc,primary,0.62,0.43301587301587297
+Mn_chert,primary,0.62,0.3705555555555555
+limestone,primary,0.92,0.5438095238095237
+blueschist,primary,0.82,0.5801587301587301
+talc,extended,0.64,0.4415079365079365
+Mn_chert,extended,0.68,0.4745238095238095
+limestone,extended,0.8,0.542063492063492
+blueschist,extended,0.58,0.248015873015873

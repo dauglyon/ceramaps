@@ -1,0 +1,9 @@
+{
+  "fetched_at": "2026-04-28T05:20:54.305587+00:00",
+  "source_url": "https://mrdata.usgs.gov/magnetic/magnetic.gxf.gz",
+  "raw_gz_sha256": "f30f155c8e49008b918f750743fe7cf4e43c72548c2f5e6a3b3d0fb986ddb023",
+  "raw_gxf_sha256": "ea5490cf8dcf87c8768eac0cee006cc9aba5a6abbe02f692fac7e94988e3bcc1",
+  "out_tif": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/namag_extended.tif",
+  "out_tif_sha256": "2e0b6ebd0b7878e5251eafb5f6fb9c29ada4f5d3d4c36d218c5ced50e2aa8695",
+  "out_tif_size": 62778
+}

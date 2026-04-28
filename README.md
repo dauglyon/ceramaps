@@ -16,6 +16,7 @@ READMEs cover specifics.
 |---|---|---|---|
 | 01 | [`01-franciscan-coastal-belt/`](./01-franciscan-coastal-belt/) | Coastal Belt, Franciscan Complex (Gualala–Mendocino) | complete — see [REPORT.md](./01-franciscan-coastal-belt/REPORT.md). Negative finding: aeromagnetics is largely the wrong tool for ceramic-grade sourcing in this terrane |
 | 02 | [`02-elk-big-river/`](./02-elk-big-river/) | Mendocino coast, Elk River to Big River | complete — see [REPORT.md](./02-elk-big-river/REPORT.md). PRIMARY is mostly Quaternary cover with 0 known prospects; talc-signature anomaly identified at 39.166° N / -123.724° W; Mn district to the north flagged as EXTENDED context |
+| 03 | [`03-mendocino-validation/`](./03-mendocino-validation/) | Same bbox as Project 02 — independent re-evaluation | complete — see [REPORT.md](./03-mendocino-validation/REPORT.md), [02_AUDIT.md](./03-mendocino-validation/02_AUDIT.md), and [field cards](./03-mendocino-validation/data/derived/field_cards/INDEX.md). Audited 02's methodology, acquired NAMAG + LiDAR + Sentinel-2 + NGDB + BLM + landslides + CPAD, ran Method A (signature) + B (PCA/k-means) + C (significance), Phase 4 robustness, Sonoma cross-val. Verdict: Bell Valley talc EXTENDED **killed**; talc PRIMARY **weakened**, NAMAG-driven shift; limestone PRIMARY + EXTENDED, blueschist PRIMARY **confirmed strong**; Mn district borderline; methodology does NOT generalise to Sonoma at cell scale |
 
 ## Cross-project notes
 

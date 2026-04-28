@@ -1,0 +1,72 @@
+{
+  "fetched_at": "2026-04-28T06:04:21.192614+00:00",
+  "bbox": [
+    -123.85,
+    39.0,
+    -123.2,
+    39.5
+  ],
+  "layers": {
+    "dc1_single_10": {
+      "size": 4386450,
+      "n_features": 926,
+      "sha256": "b6b7a7f7f6bf67330613c3659ecb6b4f44edf60556947f913e5b84551b5e01ac"
+    },
+    "dc1_single_12": {
+      "size": 4386450,
+      "n_features": 926,
+      "sha256": "b6b7a7f7f6bf67330613c3659ecb6b4f44edf60556947f913e5b84551b5e01ac"
+    },
+    "dc1_source_13": {
+      "size": 3331,
+      "n_features": 2,
+      "sha256": "07619e7ebca4d3dfcc4676cf1d498dfb91c5dad4623d856f7df8f83e85438c45"
+    },
+    "dc1_source_14": {
+      "size": 3331,
+      "n_features": 2,
+      "sha256": "07619e7ebca4d3dfcc4676cf1d498dfb91c5dad4623d856f7df8f83e85438c45"
+    },
+    "dc1_deposit_15": {
+      "size": 4730,
+      "n_features": 2,
+      "sha256": "bfa0582029298bcb12a6ccf0be124baff3d567f7f55ec4449b917a97cafece17"
+    },
+    "dc1_deposit_17": {
+      "size": 4730,
+      "n_features": 2,
+      "sha256": "bfa0582029298bcb12a6ccf0be124baff3d567f7f55ec4449b917a97cafece17"
+    },
+    "dc2_single_7": {
+      "size": 6943027,
+      "n_features": 1000,
+      "sha256": "9cb40be03a98ef62277072959477430a57b3c98c07f0d8fc815e037cc5a2039a"
+    },
+    "dc2_single_9": {
+      "size": 6943027,
+      "n_features": 1000,
+      "sha256": "9cb40be03a98ef62277072959477430a57b3c98c07f0d8fc815e037cc5a2039a"
+    },
+    "dc2_source_10": {
+      "size": 4128229,
+      "n_features": 1000,
+      "sha256": "97099f9e50483eaa7a50772f97a913e20e3926ab9d62f844eebc61ce337a638e"
+    },
+    "dc2_source_12": {
+      "size": 4128229,
+      "n_features": 1000,
+      "sha256": "97099f9e50483eaa7a50772f97a913e20e3926ab9d62f844eebc61ce337a638e"
+    },
+    "dc2_deposit_13": {
+      "size": 29479,
+      "n_features": 14,
+      "sha256": "bf5635c0e3c87edd1d8d521d9fd6b34c051b2275fc699051859973cc514d6668"
+    },
+    "dc2_deposit_15": {
+      "size": 29479,
+      "n_features": 14,
+      "sha256": "9453f485d60e8d156337571bb914ac099754b3c3559fa8ff9c130bd976e59596"
+    }
+  },
+  "out_gpkg": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/landslides_extended.gpkg"
+}

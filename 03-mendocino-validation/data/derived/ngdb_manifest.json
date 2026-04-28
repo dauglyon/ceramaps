@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-04-28T05:20:56.766166+00:00",
+  "wfs_endpoint": "https://mrdata.usgs.gov/services/wfs/ngdbsed",
+  "layer": "ms:ngdbsed",
+  "bbox": [
+    -123.85,
+    39.0,
+    -123.2,
+    39.5
+  ],
+  "raw_gml_size": 768,
+  "raw_gml_sha256": "fbd9e34042d0c7b83bbd0765ddc93e6aa66672fede094aed29a431bd49c3e6c9",
+  "n_features": 0,
+  "out_csv": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/ngdb_sediment_extended.csv"
+}

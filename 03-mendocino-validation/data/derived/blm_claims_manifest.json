@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-04-28T06:03:00.369214+00:00",
+  "endpoint": "https://gis.blm.gov/nlsdb/rest/services/Mining_Claims/MiningClaims/MapServer",
+  "bbox": [
+    -123.85,
+    39.0,
+    -123.2,
+    39.5
+  ],
+  "layers": {
+    "active": {
+      "size": 42,
+      "n_features": 0,
+      "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c"
+    },
+    "closed": {
+      "size": 3474,
+      "n_features": 3,
+      "sha256": "4a5fbb2ea69271ce7bbb89ec723037bf319fff4e299944ead7d48f2952e39205"
+    }
+  },
+  "out_gpkg": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/blm_claims_extended.gpkg"
+}

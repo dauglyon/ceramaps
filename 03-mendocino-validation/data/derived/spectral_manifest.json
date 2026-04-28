@@ -1,0 +1,76 @@
+{
+  "fetched_at": "2026-04-28T14:31:22.053854+00:00",
+  "scene_id": "S2A_10SDJ_20241003_0_L2A",
+  "scene_date": "2024-10-03",
+  "cloud_cover_percent": 0.0,
+  "bbox": [
+    -123.85,
+    39.0,
+    -123.2,
+    39.5
+  ],
+  "outputs": {
+    "ndvi": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/s2_ndvi.tif",
+    "clay_index": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/s2_clay_index.tif",
+    "exposure_mask": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/s2_exposure_mask.tif"
+  },
+  "candidate_samples": {
+    "talc_primary_02": {
+      "lon": -123.7238,
+      "lat": 39.1663,
+      "ndvi": 0.9207698702812195,
+      "clay": 2.770718574523926,
+      "exposure": false
+    },
+    "talc_primary_03_new": {
+      "lon": -123.7438,
+      "lat": 39.2037,
+      "ndvi": 0.7614175081253052,
+      "clay": 1.9280318021774292,
+      "exposure": false
+    },
+    "Mn_chert_primary": {
+      "lon": -123.6263,
+      "lat": 39.1963,
+      "ndvi": 0.8765048980712891,
+      "clay": 2.3471860885620117,
+      "exposure": false
+    },
+    "blueschist_primary": {
+      "lon": -123.6213,
+      "lat": 39.3088,
+      "ndvi": 0.9165322184562683,
+      "clay": 2.719627618789673,
+      "exposure": false
+    },
+    "limestone_primary_03_new": {
+      "lon": -123.7988,
+      "lat": 39.2788,
+      "ndvi": 0.37954992055892944,
+      "clay": 1.622132658958435,
+      "exposure": true
+    },
+    "Mn_district_02": {
+      "lon": -123.3863,
+      "lat": 39.4438,
+      "ndvi": 0.8131512999534607,
+      "clay": 2.063004970550537,
+      "exposure": false
+    },
+    "Mn_district_03_north_extension": {
+      "lon": -123.3863,
+      "lat": 39.4913,
+      "ndvi": 0.41852015256881714,
+      "clay": 1.5218281745910645,
+      "exposure": false
+    },
+    "bell_valley": {
+      "lon": -123.354,
+      "lat": 39.006,
+      "ndvi": 0.5344985723495483,
+      "clay": 1.5635814666748047,
+      "exposure": false
+    }
+  },
+  "notes": "Sentinel-2 has only two SWIR bands (B11 1610 nm, B12 2190 nm), too broad to specifically isolate Mg-OH (2200 nm) vs Al-OH (2160 nm) or carbonate (2330 nm). The B11/B12 ratio is a clay PROXY only. Use ASTER (bands 6/7/8) for true Mg-OH separation."
+}

@@ -1,0 +1,65 @@
+{
+  "namag_vs_sim_merged_spearman": 0.24830947331357947,
+  "namag_vs_sim_residual_spearman": 0.1930678395166444,
+  "namag_vs_sim_merged_pearson": 0.6595806129373359,
+  "namag_vs_sim_residual_pearson": 0.29452233627651997,
+  "n_finite_cells": 52000,
+  "cell_samples": [
+    {
+      "cell": "talc_primary_top",
+      "lon": -123.724,
+      "lat": 39.166,
+      "namag": -60.0727653503418,
+      "sim_merged": -148.12525939941406,
+      "sim_residual": -4.057899475097656
+    },
+    {
+      "cell": "talc_primary_top_2",
+      "lon": -123.726,
+      "lat": 39.166,
+      "namag": -60.308982849121094,
+      "sim_merged": -149.27822875976562,
+      "sim_residual": -4.098737716674805
+    },
+    {
+      "cell": "east_edge_cluster",
+      "lon": -123.626,
+      "lat": 39.196,
+      "namag": -47.59827423095703,
+      "sim_merged": -175.87741088867188,
+      "sim_residual": -5.27011775970459
+    },
+    {
+      "cell": "east_edge_blueschist",
+      "lon": -123.621,
+      "lat": 39.309,
+      "namag": -46.961341857910156,
+      "sim_merged": -131.0913543701172,
+      "sim_residual": 2.3675315380096436
+    },
+    {
+      "cell": "primary_centre",
+      "lon": -123.74,
+      "lat": 39.22,
+      "namag": -69.605224609375,
+      "sim_merged": -170.44444274902344,
+      "sim_residual": 1.0533779859542847
+    },
+    {
+      "cell": "bell_valley_um",
+      "lon": -123.354,
+      "lat": 39.006,
+      "namag": -38.71327590942383,
+      "sim_merged": -145.86846923828125,
+      "sim_residual": -2.843144178390503
+    },
+    {
+      "cell": "mn_district",
+      "lon": -123.389,
+      "lat": 39.444,
+      "namag": -48.98099899291992,
+      "sim_merged": -131.52842712402344,
+      "sim_residual": -2.255643129348755
+    }
+  ]
+}

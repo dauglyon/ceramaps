@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-04-28T14:30:43.490040+00:00",
+  "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/historical/n40w124/USGS_13_n40w124_20250520.tif",
+  "raw_sha256": "bd6cec7b7aeac5c7c4613751e9bf257270c2b7fd86eb2bd66475533184dcfadd",
+  "raw_size": 412850110,
+  "working_grid_res_deg": 0.0005,
+  "slope_tif": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/dem_slope.tif",
+  "hummock_tif": "/home/dauglyon/projects/ceramaps/03-mendocino-validation/data/derived/dem_hummock.tif",
+  "bbox": [
+    -123.85,
+    39.0,
+    -123.2,
+    39.5
+  ]
+}

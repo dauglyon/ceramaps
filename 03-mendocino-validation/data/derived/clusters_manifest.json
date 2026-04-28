@@ -1,0 +1,193 @@
+{
+  "n_clusters": 8,
+  "n_pca_components": 4,
+  "feature_names": [
+    "gravity",
+    "namag",
+    "sim_residual",
+    "slope",
+    "hummock",
+    "dist_to_um",
+    "dist_to_melange",
+    "dist_to_franciscan",
+    "dist_to_fault"
+  ],
+  "explained_variance_ratio": [
+    0.3662608563899994,
+    0.17443059384822845,
+    0.1540222316980362,
+    0.1303318291902542
+  ],
+  "cluster_summary": [
+    {
+      "cluster": 0,
+      "n_cells": 4387,
+      "frac_extended": 0.0873365053453047,
+      "n_in_primary": 1799,
+      "n_in_franciscan": 0,
+      "n_in_um": 0,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": -6.305657863616943,
+        "namag": -52.850311279296875,
+        "sim_residual": -2.285372734069824,
+        "slope": 2.583885431289673,
+        "hummock": 2.300956964492798,
+        "dist_to_um": 61587.4921875,
+        "dist_to_melange": 68035.0546875,
+        "dist_to_franciscan": 40223.9453125,
+        "dist_to_fault": 34366.62890625
+      }
+    },
+    {
+      "cluster": 1,
+      "n_cells": 9812,
+      "frac_extended": 0.19533754056260078,
+      "n_in_primary": 3172,
+      "n_in_franciscan": 0,
+      "n_in_um": 0,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": 2.1870639324188232,
+        "namag": -47.89678192138672,
+        "sim_residual": -0.9062060117721558,
+        "slope": 18.827695846557617,
+        "hummock": 14.673903465270996,
+        "dist_to_um": 37073.46875,
+        "dist_to_melange": 57206.15625,
+        "dist_to_franciscan": 28086.189453125,
+        "dist_to_fault": 18342.943359375
+      }
+    },
+    {
+      "cluster": 2,
+      "n_cells": 9465,
+      "frac_extended": 0.1884294559136788,
+      "n_in_primary": 0,
+      "n_in_franciscan": 5904,
+      "n_in_um": 7,
+      "n_in_melange": 14,
+      "feature_means": {
+        "gravity": 1.2578860521316528,
+        "namag": -45.97250747680664,
+        "sim_residual": -0.37463513016700745,
+        "slope": 12.783014297485352,
+        "hummock": 9.19244384765625,
+        "dist_to_um": 38966.37109375,
+        "dist_to_melange": 20929.326171875,
+        "dist_to_franciscan": 1136.19873046875,
+        "dist_to_fault": 3355.292236328125
+      }
+    },
+    {
+      "cluster": 3,
+      "n_cells": 591,
+      "frac_extended": 0.011765642730584698,
+      "n_in_primary": 416,
+      "n_in_franciscan": 0,
+      "n_in_um": 0,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": 0.9510275721549988,
+        "namag": 2.598625898361206,
+        "sim_residual": 14.270769119262695,
+        "slope": 1.1608315706253052,
+        "hummock": 4.142113208770752,
+        "dist_to_um": 52315.2265625,
+        "dist_to_melange": 74104.5546875,
+        "dist_to_franciscan": 45923.91796875,
+        "dist_to_fault": 21580.9375
+      }
+    },
+    {
+      "cluster": 4,
+      "n_cells": 3246,
+      "frac_extended": 0.06462144890605404,
+      "n_in_primary": 0,
+      "n_in_franciscan": 350,
+      "n_in_um": 0,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": -20.17425537109375,
+        "namag": -47.6542854309082,
+        "sim_residual": 0.004442851524800062,
+        "slope": 20.092185974121094,
+        "hummock": 15.081530570983887,
+        "dist_to_um": 52949.76171875,
+        "dist_to_melange": 33101.66015625,
+        "dist_to_franciscan": 8059.97412109375,
+        "dist_to_fault": 7768.14599609375
+      }
+    },
+    {
+      "cluster": 5,
+      "n_cells": 15625,
+      "frac_extended": 0.31106288945073757,
+      "n_in_primary": 2,
+      "n_in_franciscan": 314,
+      "n_in_um": 22,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": 1.88823401927948,
+        "namag": -41.62407684326172,
+        "sim_residual": -0.12015888839960098,
+        "slope": 20.48056411743164,
+        "hummock": 15.206656455993652,
+        "dist_to_um": 21860.892578125,
+        "dist_to_melange": 43594.30859375,
+        "dist_to_franciscan": 10244.1142578125,
+        "dist_to_fault": 8986.779296875
+      }
+    },
+    {
+      "cluster": 6,
+      "n_cells": 3138,
+      "frac_extended": 0.062471382214170534,
+      "n_in_primary": 846,
+      "n_in_franciscan": 0,
+      "n_in_um": 0,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": 0.6378016471862793,
+        "namag": -41.125465393066406,
+        "sim_residual": 0.14620795845985413,
+        "slope": 2.4101126194000244,
+        "hummock": 2.289881706237793,
+        "dist_to_um": 40815.3203125,
+        "dist_to_melange": 69291.015625,
+        "dist_to_franciscan": 37734.0234375,
+        "dist_to_fault": 13271.3681640625
+      }
+    },
+    {
+      "cluster": 7,
+      "n_cells": 3967,
+      "frac_extended": 0.07897513487686887,
+      "n_in_primary": 108,
+      "n_in_franciscan": 0,
+      "n_in_um": 0,
+      "n_in_melange": 0,
+      "feature_means": {
+        "gravity": -14.776384353637695,
+        "namag": -45.2337532043457,
+        "sim_residual": -0.3232806921005249,
+        "slope": 18.253925323486328,
+        "hummock": 14.337255477905273,
+        "dist_to_um": 58743.31640625,
+        "dist_to_melange": 55677.48046875,
+        "dist_to_franciscan": 28220.216796875,
+        "dist_to_fault": 26082.3671875
+      }
+    }
+  ],
+  "candidate_clusters": {
+    "talc_primary_02": 0,
+    "talc_primary_03_new": 1,
+    "Mn_chert_primary": 1,
+    "blueschist_primary": 1,
+    "limestone_primary_03_new": 0,
+    "Mn_district_02": 2,
+    "Mn_district_03_north_extension": 4,
+    "bell_valley": 5
+  }
+}
